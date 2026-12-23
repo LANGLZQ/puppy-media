@@ -1,0 +1,9 @@
+[project]
+name = "puppy-media"
+version = "1.1.0"
+description = "小狗影音库：本地电影/剧集/音乐扫描入库、续播、收藏（无广告）"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+puppy-media = "mediacore.cli:main"
